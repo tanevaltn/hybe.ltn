@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Pop Workload Analytics</title>
+    <style>
+        body { background: #0f172a; color: #f8fafc; font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        .wrap { max-width: 850px; margin: 0 auto; }
+        h1 { color: #38bdf8; text-align: center; }
+        .sub { color: #94a3b8; text-align: center; margin-bottom: 30px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; margin-bottom: 25px; }
+        .stat { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 15px; text-align: center; }
+        .num { font-size: 1.8rem; font-weight: bold; color: #38bdf8; }
+        .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+        .card h2 { margin-top: 0; color: #38bdf8; font-size: 1.2rem; }
+        .bar-bg { background: #334155; border-radius: 6px; height: 22px; margin: 8px 0 15px; overflow: hidden; }
+        .bar { background: #38bdf8; height: 100%; text-align: right; padding-right: 8px; font-size: 0.85rem; color: #0f172a; font-weight: bold; }
+        .bar.alt { background: #818cf8; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { text-align: left; padding: 10px; border-bottom: 1px solid #334155; }
+        th { color: #38bdf8; }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1>Entertainment Industry Workload Analytics</h1>
+    <p class="sub">Quantitative Case Study: Release Pace & Artist Health Metrics (2024–2026)</p>
+
+    <div class="grid">
+        <div class="stat"><div class="num">468 Days</div><div>Observation Period</div></div>
+        <div class="stat"><div class="num">19.5 Days</div><div>Avg. Interval per Track</div></div>
+        <div class="stat"><div class="num">6 Cases</div><div>Health Hiatuses (6 Mos)</div></div>
+        <div class="stat"><div class="num">10 Years</div><div>UMG Distribution Deal</div></div>
+    </div>
+
+    <div class="card">
+        <h2>Release Pace Comparison (Days Between Tracks)</h2>
+        <div>ILLIT (24 tracks in 468 days — High Density)</div>
+        <div class="bar-bg"><div class="bar" style="width: 43%;">19.5 days</div></div>
+        <div>Standard Pop Industry Benchmark</div>
+        <div class="bar-bg"><div class="bar alt" style="width: 100%;">45.0 days</div></div>
+    </div>
+
+    <div class="card">
+        <h2>Documented Health Hiatuses</h2>
+        <table>
+            <tr><th>Artist</th><th>Group</th><th>Reason</th></tr>
+            <tr><td>Megan</td><td>KATSEYE</td><td>Physical Injury (Ankle)</td></tr>
+            <tr><td>Moka</td><td>ILLIT</td><td>Mental Exhaustion (2 pauses in 3 mos)</td></tr>
+            <tr><td>Sophia</td><td>KATSEYE</td><td>Mental & Physical Strain</td></tr>
+            <tr><td>Manon</td><td>KATSEYE</td><td>Health Exhaustion</td></tr>
+            <tr><td>Chaewon</td><td>LE SSERAFIM</td><td>Neck Injury & Post-Illness</td></tr>
+        </table>
+    </div>
